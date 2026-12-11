@@ -1,0 +1,6 @@
+{
+  "name": "두더지 잡기 스튜디오",
+  "description": "단일 index.html로 즐기는 미니멀 스튜디오 스타일 9구멍 두더지 잡기 게임 (10초 제한, 0.8초 출현, 브라우저 저장 Top 3 랭킹)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
